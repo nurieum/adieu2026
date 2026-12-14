@@ -4,18 +4,6 @@
 <base target="_top">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dear, 2026 · 송년 음악회 편지 이벤트</title>
-<meta name="description" content="브솔예술단 송년 음악회 사전 이벤트 — 2026년의 나에게 편지를 보내 주세요.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Dear, 2026 · 2026년의 나에게 편지 보내기">
-<meta property="og:description" content="브솔예술단 송년 음악회 사전 이벤트 · 공감 TOP 5 앙코르 편지 선물">
-<meta property="og:image" content="https://nurieum.github.io/adieu2026/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:url" content="https://nurieum.github.io/adieu2026/">
-<meta name="theme-color" content="#0c1f17">
-<link rel="icon" type="image/png" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
@@ -185,8 +173,8 @@ textarea.msg{width:100%;height:120px;resize:none;border:0;padding:0;background:r
     <div class="letter paper">
       <div class="serif" style="font-size:38px;color:var(--gold3);line-height:1">Adieu 2026</div>
       <div style="margin-top:14px;font-size:13px;font-weight:700;color:var(--ink2);letter-spacing:.5px">브솔예술단 제3회 정기연주회</div>
-      <h2 class="jua" style="margin:16px 0 0;font-size:30px;line-height:1.32;letter-spacing:-.8px;color:var(--ink)">2026년의 나에게<br>편지를 보내주세요</h2>
-      <div class="batang" style="margin-top:12px;font-size:14px;color:var(--goldtxt)">수고한 올해의 나에게, 따뜻한 한마디</div>
+      <h2 class="jua" style="margin:16px 0 0;font-size:30px;line-height:1.32;letter-spacing:-.8px;color:var(--ink)">나와 동료에게<br>편지를 보내 주세요</h2>
+      <div class="batang" style="margin-top:12px;font-size:14px;color:var(--goldtxt)">수고한 한 해, 따뜻한 한마디</div>
       <div class="staff"><i></i><i></i><i></i><i></i><i></i></div>
     </div>
     <svg class="front" viewBox="0 0 362 300" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,10 181,72 362,10 362,300 0,300" fill="#1f4e3d"></polygon><polyline points="0,10 181,72 362,10" fill="none" stroke="#2c6650" stroke-width="1"></polyline></svg>
@@ -214,7 +202,7 @@ textarea.msg{width:100%;height:120px;resize:none;border:0;padding:0;background:r
     </div>
     <div style="display:flex;flex-direction:column;gap:6px">
       <div style="display:flex;justify-content:space-between;align-items:baseline"><label for="w-msg" class="lbl">하고 싶은 말</label><span class="lbl" id="w-cnt">0 / 100</span></div>
-      <textarea id="w-msg" class="msg" placeholder="올해의 나에게 하고 싶은 말을 적어 주세요."></textarea>
+      <textarea id="w-msg" class="msg" placeholder="나에게, 또는 동료에게 하고 싶은 말을 적어 주세요."></textarea>
     </div>
     <div style="display:flex;flex-direction:column;gap:8px">
       <span class="to-h">From.</span>
@@ -318,11 +306,11 @@ textarea.msg{width:100%;height:120px;resize:none;border:0;padding:0;background:r
   <div class="left">
     <span class="serif" style="font-size:2.4cqw;color:var(--gold)">Dear, 2026</span>
     <span style="margin-top:.8cqw;font-size:1.25cqw;color:var(--sub);letter-spacing:1px">브솔예술단 제3회 정기연주회 · 송년 음악회</span>
-    <h1 class="jua" id="sc-title" style="margin:2.2cqw 0 0;font-size:3.2cqw;line-height:1.3">2026년의 나에게<br>도착한 편지</h1>
+    <h1 class="jua" id="sc-title" style="margin:2.2cqw 0 0;font-size:3.2cqw;line-height:1.3">나와 동료에게<br>도착한 편지</h1>
     <div style="margin-top:2.4cqw;height:1px;background:#3c5a4c"></div>
     <div id="sc-award" class="hidden" style="margin-top:1.8cqw;flex-direction:column;gap:.8cqw"><span id="sc-rank-label" style="font-size:1.4cqw;color:var(--sub)"></span><span style="display:flex;align-items:baseline;gap:.6cqw"><b class="serif" id="sc-rank" style="font-size:9cqw;color:var(--gold2);line-height:1">1</b><span class="jua" style="font-size:3cqw">위</span></span><span id="sc-hearts" style="font-size:1.6cqw;color:#dfe6e1"></span></div>
     <div id="sc-countbox" style="margin-top:1.8cqw;display:flex;align-items:baseline;gap:1cqw"><b class="serif" id="sc-count" style="font-size:7.2cqw;color:var(--gold2);line-height:1">0</b><span style="font-size:1.4cqw">통</span></div>
-    <div id="sc-qrbox" style="margin-top:2.6cqw;display:flex;gap:1.4cqw;align-items:center"><div id="qr"></div><span style="font-size:1.25cqw;line-height:1.6;color:#dfe6e1">QR을 찍고<br>올해의 나에게 편지를 보내 주세요.</span></div>
+    <div id="sc-qrbox" style="margin-top:2.6cqw;display:flex;gap:1.4cqw;align-items:center"><div id="qr"></div><span style="font-size:1.25cqw;line-height:1.6;color:#dfe6e1">QR을 찍고<br>나와 동료에게 편지를 보내 주세요.</span></div>
   </div>
   <div>
     <div class="sheet" id="sc-sheet">
@@ -354,10 +342,9 @@ textarea.msg{width:100%;height:120px;resize:none;border:0;padding:0;background:r
 <div id="modal" class="hidden"><div class="box"><p id="mo-text"></p><div class="acts"><button type="button" id="mo-no" style="border:1px solid var(--ink2);background:none;color:var(--ink)">취소</button><button type="button" id="mo-yes" style="border:0;background:var(--red);color:#fff">확인</button></div></div></div>
 
 <script>
-var API_URL = "https://script.google.com/macros/s/AKfycby3fKzFCEXD2mFNBOeJJR47oRDbH6bLcYbK74i5N-AlihJ3wq0HxZMCexNgTpzreJKW7w/exec";
-var APP_URL = location.origin + location.pathname;
-var INITIAL_VIEW = (new URLSearchParams(location.search).get('view') || '');
-var INITIAL_ID = (new URLSearchParams(location.search).get('id') || '');
+var APP_URL = <?!= JSON.stringify(appUrl) ?>;
+var INITIAL_VIEW = <?!= JSON.stringify(initialView) ?>;
+var INITIAL_ID = <?!= JSON.stringify(initialId) ?>;
 </script>
 <script>
 (function () {
